@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090b10">
+<meta name="description" content="خانه ما؛ دفتر خاطرات و پروفایل خانواده">
+<title>خانه ما | دفتر خانوادگی</title>
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#090b10;--panel:#11151d;--panel2:#171d27;--line:#28313e;--gold:#d8b46a;--gold2:#f0d99b;--muted:#9ba6b5;--text:#f4f1e9;--danger:#e47777}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% -10%,#29303b 0,transparent 38%),var(--bg);color:var(--text);font-family:Vazirmatn,sans-serif;min-height:100vh}
+button,input,textarea,select{font:inherit}button{cursor:pointer}
+.app{max-width:1180px;margin:auto;padding:16px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 4px 20px}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:46px;height:46px;border:1px solid #806a40;border-radius:15px;display:grid;place-items:center;color:var(--gold2);font-size:23px;background:linear-gradient(145deg,#27251e,#10141b);box-shadow:0 8px 25px #0008}
+h1{font-size:21px;margin:0}.sub{color:var(--muted);font-size:12px}.top-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:9px 13px;border-radius:12px;font-size:13px}.btn.gold{background:linear-gradient(135deg,#e7cb8d,#b38a43);color:#17130a;border:0;font-weight:800}.btn.danger{color:#ffaaaa;border-color:#663b3b}
+.layout{display:grid;grid-template-columns:220px 1fr;gap:16px}.side,.content,.card{background:linear-gradient(145deg,#151b25,#0f131a);border:1px solid var(--line);border-radius:20px}
+.side{padding:14px;height:max-content;position:sticky;top:12px}.nav{width:100%;text-align:right;background:transparent;color:var(--muted);border:0;padding:12px;border-radius:12px;margin:3px 0}.nav.active,.nav:hover{background:#242a34;color:var(--gold2)}
+.content{padding:18px;min-height:600px}.hero{border:1px solid #5b4b30;border-radius:18px;padding:25px;background:linear-gradient(100deg,#111720eF,#111720c9),url('https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1400&q=80') center/cover;margin-bottom:17px}
+.hero h2{font-size:27px;margin:0 0 7px}.hero p{color:#d2d0c8;margin:0;max-width:550px;line-height:2}
+.section-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:18px 0 12px}.section-title h2{font-size:18px;margin:0}.gold-text{color:var(--gold2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.card{padding:15px}.member{display:flex;align-items:center;gap:12px}.avatar{width:55px;height:55px;border-radius:17px;background:#282c32;border:1px solid #806a40;display:grid;place-items:center;font-size:22px;color:var(--gold2);overflow:hidden}.avatar img,.photo img{width:100%;height:100%;object-fit:cover}.muted{color:var(--muted);font-size:13px}.profile-head{display:flex;align-items:center;gap:15px;margin-bottom:18px}.profile-head .avatar{width:80px;height:80px;font-size:30px}
+.field{display:grid;gap:6px;margin:10px 0}.field label{font-size:13px;color:var(--muted)}input,textarea,select{width:100%;background:#0b0f15;border:1px solid var(--line);border-radius:11px;padding:11px;color:var(--text);outline:none}textarea{min-height:95px;resize:vertical}
+.memory{display:grid;grid-template-columns:100px 1fr;gap:13px}.photo{height:100px;border-radius:13px;background:#252b34;overflow:hidden;display:grid;place-items:center;color:var(--muted);font-size:12px}
+.pill{display:inline-block;border:1px solid #5a4b31;color:var(--gold2);border-radius:30px;padding:3px 9px;font-size:11px}
+footer{text-align:center;color:#818b98;font-size:12px;padding:24px 8px 10px;line-height:2}
+.modal{position:fixed;inset:0;background:#000b;display:none;place-items:center;padding:18px;z-index:5}.modal.show{display:grid}.dialog{width:min(520px,100%);background:#121821;border:1px solid var(--line);border-radius:20px;padding:20px;max-height:90vh;overflow:auto}.dialog h3{margin-top:0}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#263323;color:#e5f4dd;border:1px solid #54704b;padding:10px 16px;border-radius:12px;display:none;z-index:9}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.side{position:static;display:flex;overflow:auto;gap:4px;padding:8px}.nav{white-space:nowrap;width:auto;margin:0;padding:9px 12px}.content{padding:13px;min-height:65vh}.hero{padding:20px}.hero h2{font-size:23px}header{align-items:flex-start}.top-actions .btn{padding:8px;font-size:12px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header>
+ <div class="brand"><div class="logo">⌂</div><div><h1>خانه ما</h1><div class="sub">دفتر خاطرات و داستان خانواده</div></div></div>
+ <div class="top-actions"><button class="btn" id="backupBtn">پشتیبان‌گیری</button><button class="btn" id="adminBtn">مدیریت</button></div>
+</header>
+<div class="layout">
+ <aside class="side" id="sidebar">
+  <button class="nav active" data-page="home">⌂　 صفحه اصلی</button>
+  <button class="nav" data-page="leila">♡　 لیلا</button>
+  <button class="nav" data-page="amin">♙　 امین</button>
+  <button class="nav" data-page="taha">✦　 طاها</button>
+  <button class="nav" data-page="memories">▤　 خاطرات</button>
+  <button class="nav" data-page="about">ⓘ　 درباره برنامه</button>
+ </aside>
+ <main class="content" id="view"></main>
+</div>
+<footer>طراح: <b class="gold-text">طاها مرادی</b>　|　همراه در توسعه: <b class="gold-text">ChatGPT (GPT-6)</b> و <b class="gold-text">Gemini</b><br>اطلاعات این برنامه روی همین دستگاه ذخیره می‌شود.</footer>
+</div>
+<div class="modal" id="modal"><div class="dialog" id="dialog"></div></div><div class="toast" id="toast"></div>
+<input type="file" id="restoreFile" accept="application/json" hidden>
+<script>
+const $=s=>document.querySelector(s);
+const defaults={
+ members:{
+  leila:{name:"لیلا",born:"۱۳۶۵",city:"تهران",job:"",likes:"",bio:"اینجا می‌توانیم درباره لیلا، علاقه‌ها و خاطراتش بنویسیم.",photo:""},
+  amin:{name:"امین",born:"۱۳۶۰",city:"تهران",job:"",likes:"",bio:"اینجا می‌توانیم درباره امین، علاقه‌ها و خاطراتش بنویسیم.",photo:""},
+  taha:{name:"طاها",born:"۱۳۸۸",city:"تهران",job:"دانش‌آموز",likes:"",bio:"اصالتاً گیلانی هستم و در تهران زندگی می‌کنم.",photo:""}
+ },
+ memories:[{id:1,title:"قلعه رودخان",date:"",caption:"یکی از خاطره‌های زیبای خانوادگی؛ اینجا می‌توانیم عکس و توضیحات بیشتری اضافه کنیم.",photo:""}],
+ pin:"1234"
+};
+let data;try{data=JSON.parse(localStorage.getItem("khanehma_v1"))||structuredClone(defaults)}catch(e){data=structuredClone(defaults)}
+function save(){localStorage.setItem("khanehma_v1",JSON.stringify(data))}
+function toast(s){let t=$("#toast");t.textContent=s;t.style.display="block";setTimeout(()=>t.style.display="none",2200)}
+function safe(s=""){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function show(page="home"){document.querySelectorAll(".nav").forEach(b=>b.classList.toggle("active",b.dataset.page===page));let v=$("#view");
+ if(page==="home"){v.innerHTML=`<section class="hero"><span class="pill">خانواده، ریشه‌ها، خاطره‌ها</span><h2>به <span class="gold-text">خانه ما</span> خوش آمدید</h2><p>اینجا گوشه‌ای امن و صمیمی برای نگهداری داستان اعضای خانواده، عکس‌ها و لحظه‌های به‌یادماندنی ماست.</p></section><div class="section-title"><h2>اعضای خانواده</h2></div><div class="grid">${Object.entries(data.members).map(([id,m])=>`<div class="card"><div class="member"><div class="avatar">${m.photo?`<img src="${m.photo}">`:m.name[0]}</div><div><b>${safe(m.name)}</b><div class="muted">${safe(m.job||"عضو خانواده")}</div></div></div><p class="muted">${safe(m.city||"")}</p><button class="btn" data-open="${id}">مشاهده پروفایل</button></div>`).join("")}</div><div class="section-title"><h2>آخرین خاطره</h2><button class="btn" data-open="memories">همه خاطرات</button></div><div class="card">${safe(data.memories[0]?.title||"هنوز خاطره‌ای ثبت نشده")}</div>`}
+ else if(data.members[page]){let m=data.members[page];v.innerHTML=`<div class="profile-head"><div class="avatar">${m.photo?`<img src="${m.photo}">`:m.name[0]}</div><div><h2>${safe(m.name)}</h2><span class="pill">پروفایل خانوادگی</span></div></div><div class="grid"><div class="card"><div class="muted">سال تولد</div><b>${safe(m.born||"—")}</b></div><div class="card"><div class="muted">شهر</div><b>${safe(m.city||"—")}</b></div><div class="card"><div class="muted">شغل / تحصیلات</div><b>${safe(m.job||"—")}</b></div><div class="card"><div class="muted">علاقه‌مندی‌ها</div><b>${safe(m.likes||"—")}</b></div></div><div class="section-title"><h2>درباره ${safe(m.name)}</h2><button class="btn gold" id="editProfile">ویرایش پروفایل</button></div><div class="card">${safe(m.bio||"هنوز توضیحی نوشته نشده.")}</div>`;$("#editProfile").onclick=()=>editProfile(page)}
+ else if(page==="memories"){v.innerHTML=`<div class="section-title"><h2>خاطرات خانواده</h2><button class="btn gold" id="addMemory">+ افزودن خاطره</button></div><div class="grid">${data.memories.map((m,i)=>`<article class="card memory"><div class="photo">${m.photo?`<img src="${m.photo}">`:"عکس خاطره"}</div><div><b>${safe(m.title)}</b><div class="muted">${safe(m.date||"")}</div><p class="muted">${safe(m.caption||"")}</p><button class="btn danger" data-delete="${i}">حذف</button></div></article>`).join("")||'<p class="muted">هنوز خاطره‌ای ثبت نشده است.</p>'}</div>`;$("#addMemory").onclick=addMemory;v.querySelectorAll("[data-delete]").forEach(b=>b.onclick=()=>{if(confirm("این خاطره حذف شود؟")){data.memories.splice(+b.dataset.delete,1);save();show("memories")}})}
+ else if(page==="about"){v.innerHTML=`<div class="section-title"><h2>درباره خانه ما</h2></div><div class="card"><h3 class="gold-text">یک یادگاری خانوادگی</h3><p class="muted">خانه ما برای ثبت پروفایل اعضای خانواده و نگهداری خاطرات ساخته شده است. می‌توانی نام‌ها، عکس‌ها و نوشته‌ها را ویرایش کنی و از اطلاعاتت نسخه پشتیبان بگیری.</p><hr style="border-color:var(--line)"><p>طراح: <b class="gold-text">طاها مرادی</b></p><p>همراه در توسعه: <b class="gold-text">ChatGPT (GPT-6)</b> و <b class="gold-text">Gemini</b></p><p class="muted">نسخه وب‌اپلیکیشن ۱٫۰</p></div>`}
+}
+function openModal(html){$("#dialog").innerHTML=html;$("#modal").classList.add("show")}
+function closeModal(){$("#modal").classList.remove("show")}
+$("#modal").addEventListener("click",e=>{if(e.target.id==="modal")closeModal()});
+function editProfile(id){let m=data.members[id];openModal(`<h3>ویرایش پروفایل ${safe(m.name)}</h3><form id="profileForm"><div class="field"><label>نام</label><input name="name" value="${safe(m.name)}" required></div><div class="field"><label>سال تولد</label><input name="born" value="${safe(m.born)}"></div><div class="field"><label>شهر</label><input name="city" value="${safe(m.city)}"></div><div class="field"><label>شغل / تحصیلات</label><input name="job" value="${safe(m.job)}"></div><div class="field"><label>علاقه‌مندی‌ها</label><input name="likes" value="${safe(m.likes)}"></div><div class="field"><label>درباره</label><textarea name="bio">${safe(m.bio)}</textarea></div><div class="field"><label>عکس پروفایل</label><input type="file" name="photo" accept="image/*"></div><button class="btn gold">ذخیره تغییرات</button> <button type="button" class="btn" id="cancel">انصراف</button></form>`);$("#cancel").onclick=closeModal;$("#profileForm").onsubmit=async e=>{e.preventDefault();let f=e.target;["name","born","city","job","likes","bio"].forEach(k=>m[k]=f.elements[k].value);if(f.photo.files[0])m.photo=await toData(f.photo.files[0]);save();closeModal();show(id);toast("پروفایل ذخیره شد")}}
+function addMemory(){openModal(`<h3>افزودن خاطره</h3><form id="memoryForm"><div class="field"><label>عنوان خاطره</label><input name="title" required></div><div class="field"><label>تاریخ</label><input name="date" placeholder="مثلاً تابستان ۱۴۰۵"></div><div class="field"><label>توضیحات</label><textarea name="caption"></textarea></div><div class="field"><label>عکس</label><input type="file" name="photo" accept="image/*"></div><button class="btn gold">ثبت خاطره</button> <button type="button" class="btn" id="cancel">انصراف</button></form>`);$("#cancel").onclick=closeModal;$("#memoryForm").onsubmit=async e=>{e.preventDefault();let f=e.target;data.memories.unshift({id:Date.now(),title:f.title.value,date:f.date.value,caption:f.caption.value,photo:f.photo.files[0]?await toData(f.photo.files[0]):""});save();closeModal();show("memories");toast("خاطره اضافه شد")}}
+function toData(file){return new Promise((resolve,reject)=>{let r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=reject;r.readAsDataURL(file)})}
+function admin(){openModal(`<h3>ورود به مدیریت</h3><p class="muted">رمز اولیه: ۱۲۳۴ (بعد از ورود آن را تغییر بده)</p><form id="login"><div class="field"><label>رمز مدیریت</label><input name="pin" type="password" inputmode="numeric" required></div><button class="btn gold">ورود</button></form>`);$("#login").onsubmit=e=>{e.preventDefault();if(e.target.pin.value===data.pin){openModal(`<h3>مدیریت برنامه</h3><button class="btn" id="changePin">تغییر رمز مدیریت</button><button class="btn" id="export">دریافت نسخه پشتیبان</button><button class="btn" id="restore">بازیابی نسخه پشتیبان</button><p class="muted">اطلاعات فقط روی همین دستگاه و مرورگر ذخیره می‌شود.</p><button class="btn" id="done">بستن</button>`);$("#changePin").onclick=()=>{openModal(`<h3>تغییر رمز</h3><form id="pinForm"><div class="field"><label>رمز جدید (حداقل ۴ رقم)</label><input name="pin" type="password" minlength="4" required></div><button class="btn gold">ذخیره رمز</button></form>`);$("#pinForm").onsubmit=e=>{e.preventDefault();data.pin=e.target.pin.value;save();closeModal();toast("رمز تغییر کرد")}};$("#export").onclick=backup;$("#restore").onclick=()=>{$("#restoreFile").click();closeModal()};$("#done").onclick=closeModal}else toast("رمز اشتباه است")}}
+function backup(){let blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="khaneh-ma-backup.json";a.click();URL.revokeObjectURL(a.href);toast("نسخه پشتیبان آماده شد")}
+$("#restoreFile").onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let d=JSON.parse(await f.text());if(!d.members||!Array.isArray(d.memories))throw Error();data=d;save();show("home");toast("اطلاعات بازیابی شد")}catch(err){toast("فایل پشتیبان معتبر نیست")}e.target.value=""};
+$("#backupBtn").onclick=backup;$("#adminBtn").onclick=admin;
+$("#sidebar").addEventListener("click",e=>{let b=e.target.closest("[data-page]");if(b)show(b.dataset.page)});
+$("#view").addEventListener("click",e=>{let b=e.target.closest("[data-open]");if(b)show(b.dataset.open)});
+if("serviceWorker" in navigator && location.protocol.startsWith("http"))navigator.serviceWorker.register("sw.js").catch(()=>{});
+show();
+</script>
+</body></html>
